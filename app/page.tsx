@@ -22,7 +22,7 @@ const projects = [
     name: 'Ghana Logistics API QA',
     type: 'LOGISTICS · API TESTING',
     description: 'API quality assurance work covering endpoint behaviour, request and response validation, and negative test scenarios.',
-    tags: ['Postman', 'API testing', 'Negative testing'],
+    tags: ['Postman', 'Playwright', 'API testing', 'Negative testing'],
     repo: 'Ghana-Logistics-api-QA',
     accent: 'orange',
   },
@@ -36,9 +36,40 @@ const projects = [
     accent: 'green',
   },
   {
+  title: "GhanaTel *555# USSD Telecom & MoMo QA Simulator",
+  role: "QA Automation & Security Engineer",
+  summary:
+    "Interactive mobile telecom & Mobile Money USSD testing sandbox featuring a dual-mode toggle (Buggy v1.0 vs. Fixed v1.1) to expose, document, and automate regression tests for fintech vulnerabilities.",
+  metrics: [
+    "5 Critical/High fintech defects uncovered (Negative currency & double-spend race conditions)",
+    "100% automated regression coverage with Playwright & GitHub Actions CI",
+    "Dual-build sandbox enabling live bug reproduction and patch verification",
+  ],
+  techStack: ["Playwright", "JavaScript (ES6+)", "HTML5/CSS3", "GitHub Actions", "Exploratory Testing"],
+  liveUrl: "https://github.io",
+  githubUrl: "https://github.com/moses95-dot/USSD-Telecom-Simulator",
+  highlights: [
+    {
+      id: "BUG-01",
+      title: "Negative Currency Exploit",
+      detail: "Bypassed amount validation to credit MoMo wallet with negative airtime top-ups; patched with strict > 0 boundary checks.",
+    },
+    {
+      id: "BUG-02",
+      title: "Double-Spend Race Condition",
+      detail: "Triggered concurrent async data purchases on a single balance via rapid clicks; resolved with an atomic transaction lock.",
+    },
+    {
+      id: "BUG-03 & 04",
+      title: "PIN Brute-Force & Session Leakage",
+      detail: "Enforced 3-attempt account lockout and automatic state reset on 25-second USSD inactivity timeouts.",
+    },
+  ],
+}
+  {
     number: '05',
     name: 'GhanaTel *555# USSD Simulator',
-    type: 'TELECOM & MOMO · QA AUTOMATION',
+    type: 'TELECOM & MOMO � QA AUTOMATION',
     description: 'Interactive USSD & Mobile Money testing sandbox (Buggy v1.0 vs. Fixed v1.1) uncovering negative-currency exploits, double-spend race conditions, and PIN lockouts with Playwright CI.',
     tags: ['Playwright', 'Security QA', 'GitHub Actions'],
     repo: 'USSD-Telecom-Simulator',
@@ -48,7 +79,7 @@ const projects = [
 
 const skills = [
   { group: 'Testing', items: ['Manual testing', 'Functional testing', 'Regression testing', 'Exploratory testing', 'End-to-end testing'] },
-  { group: 'API & automation', items: ['Postman', 'Playwright', 'REST API testing', 'Selenium', 'Java', 'TestNG'] },
+  { group: 'API & automation', items: ['Postman', 'REST API testing', 'Selenium', 'Java', 'TestNG'] },
   { group: 'QA workflow', items: ['Test cases', 'Bug reporting', 'Test plans', 'Jira', 'Agile / Scrum'] },
 ];
 
@@ -110,3 +141,13 @@ export default function Home() {
         </section>
 
         <section className="approach-section">
+          <div className="section-kicker">04 / HOW I WORK</div><div className="approach-layout"><h2>Quality is not<br />an afterthought<span className="accent">.</span></h2><div className="approach-steps"><div><span>01</span><section><h3>Understand</h3><p>Review requirements and identify what success should look like.</p></section></div><div><span>02</span><section><h3>Test</h3><p>Explore expected and unexpected user paths with clear test scenarios.</p></section></div><div><span>03</span><section><h3>Report</h3><p>Document reproducible defects and communicate findings clearly.</p></section></div><div><span>04</span><section><h3>Improve</h3><p>Retest fixes and help strengthen the overall user experience.</p></section></div></div></div>
+        </section>
+
+        <section className="contact-section" id="contact"><div className="contact-glow" /><div className="section-kicker">05 / GET IN TOUCH</div><h2>Let’s make better<br />software <span className="gradient-text">together.</span></h2><p>I’m open to QA opportunities, collaboration and conversations with people building useful products.</p><div className="contact-actions"><a className="button button-primary" href="https://www.linkedin.com/in/moses-nyamekeh-824985142" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a><a className="button button-secondary" href="https://github.com/moses95-dot" target="_blank" rel="noreferrer">Explore GitHub ↗</a></div></section>
+
+        <footer className="footer"><a className="brand" href="#home"><span className="brand-mark">M</span><span>moses<span className="brand-dot">.</span>qa</span></a><span>Built with curiosity and a commitment to quality.</span><a href="#home">BACK TO TOP ↑</a></footer>
+      </div>
+    </main>
+  );
+}
