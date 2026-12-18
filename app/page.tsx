@@ -109,4 +109,36 @@ export default function Home() {
           <div className="projects-note"><span className="note-icon">i</span><p>Project details will be refined with verified test evidence, screenshots and repository documentation as we develop the portfolio.</p></div>
         </section>
 
-        <section className="approach-section">
+               <section className="approach-section">
+          <div className="section-kicker">04 / HOW I WORK</div>
+          <div className="approach-layout">
+            <h2>Quality is not<br />an afterthought<span className="accent">.</span></h2>
+            <div className="approach-steps">
+              <div><span>01</span><section><h3>Understand</h3><p>Review requirements and identify what success should look like.</p></section></div>
+              <div><span>02</span><section><h3>Test</h3><p>Explore expected and unexpected user paths with clear test scenarios.</p></section></div>
+              <div><span>03</span><section><h3>Report</h3><p>Document reproducible defects and communicate findings clearly.</p></section></div>
+              <div><span>04</span><section><h3>Improve</h3><p>Retest fixes and help strengthen the overall user experience.</p></section></div>
+            </div>
+          </div>
+        </section>
+
+        <section className="contact-section" id="contact">
+          <div className="contact-glow" />
+          <div className="section-kicker">05 / GET IN TOUCH</div>
+          <h2>Let’s make better<br />software <span className="gradient-text">together.</span></h2>
+          <p>I’m open to QA opportunities, collaboration and conversations with people building useful products.</p>
+          <div className="contact-actions">
+            <a className="button button-primary" href="https://linkedin.com" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
+            <a className="button button-secondary" href="https://github.com" target="_blank" rel="noreferrer">Explore GitHub ↗</a>
+          </div>
+        </section>
+
+        <footer className="footer">
+          <a className="brand" href="#home"><span className="brand-mark">M</span><span>moses<span className="brand-dot">.</span>qa</span></a>
+          <span>Built with curiosity and a commitment to quality.</span>
+          <a href="#home">BACK TO TOP ↑</a>
+        </footer>
+      </div>
+    </main>
+  );
+}
