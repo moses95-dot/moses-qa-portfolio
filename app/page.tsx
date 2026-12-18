@@ -36,41 +36,19 @@ const projects = [
     accent: 'green',
   },
   {
-  title: "GhanaTel *555# USSD Telecom & MoMo QA Simulator",
-  role: "QA Automation & Security Engineer",
-  summary:
-    "Interactive mobile telecom & Mobile Money USSD testing sandbox featuring a dual-mode toggle (Buggy v1.0 vs. Fixed v1.1) to expose, document, and automate regression tests for fintech vulnerabilities.",
-  metrics: [
-    "5 Critical/High fintech defects uncovered (Negative currency & double-spend race conditions)",
-    "100% automated regression coverage with Playwright & GitHub Actions CI",
-    "Dual-build sandbox enabling live bug reproduction and patch verification",
-  ],
-  techStack: ["Playwright", "JavaScript (ES6+)", "HTML5/CSS3", "GitHub Actions", "Exploratory Testing"],
-  liveUrl: "https://github.io",
-  githubUrl: "https://github.com/moses95-dot/USSD-Telecom-Simulator",
-  highlights: [
-    {
-      id: "BUG-01",
-      title: "Negative Currency Exploit",
-      detail: "Bypassed amount validation to credit MoMo wallet with negative airtime top-ups; patched with strict > 0 boundary checks.",
-    },
-    {
-      id: "BUG-02",
-      title: "Double-Spend Race Condition",
-      detail: "Triggered concurrent async data purchases on a single balance via rapid clicks; resolved with an atomic transaction lock.",
-    },
-    {
-      id: "BUG-03 & 04",
-      title: "PIN Brute-Force & Session Leakage",
-      detail: "Enforced 3-attempt account lockout and automatic state reset on 25-second USSD inactivity timeouts.",
-    },
-  ],
-}
+    number: '05',
+    name: 'GhanaTel *555# USSD Simulator',
+    type: 'TELECOM & MOMO · QA AUTOMATION',
+    description: 'Interactive USSD & Mobile Money testing sandbox (Buggy v1.0 vs. Fixed v1.1) uncovering negative-currency exploits, double-spend race conditions, and PIN lockouts with Playwright CI.',
+    tags: ['Playwright', 'Security QA', 'GitHub Actions'],
+    repo: 'USSD-Telecom-Simulator',
+    accent: 'violet',
+  },
 ];
 
 const skills = [
   { group: 'Testing', items: ['Manual testing', 'Functional testing', 'Regression testing', 'Exploratory testing', 'End-to-end testing'] },
-  { group: 'API & automation', items: ['Postman', 'REST API testing', 'Selenium', 'Java', 'TestNG'] },
+  { group: 'API & automation', items: ['Postman', 'Playwright', 'REST API testing', 'Selenium', 'Java', 'TestNG'] },
   { group: 'QA workflow', items: ['Test cases', 'Bug reporting', 'Test plans', 'Jira', 'Agile / Scrum'] },
 ];
 
@@ -127,18 +105,8 @@ export default function Home() {
 
         <section className="projects-section" id="projects">
           <div className="section-heading"><div><div className="section-kicker">03 / SELECTED WORK</div><h2>Projects in practice<span className="accent">.</span></h2></div><p>Hands-on projects where I apply testing concepts to practical software scenarios.</p></div>
-          <div className="project-grid">{projects.map((project) => <article className={`project-card ${project.accent}`} key={project.repo}><div className="project-card-head"><span className="project-number">{project.number} / 04</span><span className="project-arrow">↗</span></div><div className="project-art"><div className="art-window"><div className="art-window-bar"><i /><i /><i /><span>{project.accent === 'orange' ? 'API response' : project.accent === 'cyan' ? 'journey.spec' : 'test-suite'}</span></div><div className="art-content"><div className="art-line wide" /><div className="art-line medium" /><div className="art-checks"><span>✓</span><span>✓</span><span className="check-muted">○</span></div><div className="art-line short" /></div></div><div className="art-orb" /></div><div className="project-info"><div className="project-type">{project.type}</div><h3>{project.name}</h3><p>{project.description}</p><div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><div className="project-footer"><span className="repo-name">{project.repo}</span><a href={`https://github.com/moses95-dot/${project.repo}`} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} repository`}>View repository ↗</a></div></div></article>)}</div>
+          <div className="project-grid">{projects.map((project) => <article className={`project-card ${project.accent}`} key={project.repo}><div className="project-card-head"><span className="project-number">{project.number} / 05</span><span className="project-arrow">↗</span></div><div className="project-art"><div className="art-window"><div className="art-window-bar"><i /><i /><i /><span>{project.accent === 'orange' ? 'API response' : project.accent === 'cyan' ? 'journey.spec' : 'test-suite'}</span></div><div className="art-content"><div className="art-line wide" /><div className="art-line medium" /><div className="art-checks"><span>✓</span><span>✓</span><span className="check-muted">○</span></div><div className="art-line short" /></div></div><div className="art-orb" /></div><div className="project-info"><div className="project-type">{project.type}</div><h3>{project.name}</h3><p>{project.description}</p><div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><div className="project-footer"><span className="repo-name">{project.repo}</span><a href={`https://github.com/moses95-dot/${project.repo}`} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} repository`}>View repository ↗</a></div></div></article>)}</div>
           <div className="projects-note"><span className="note-icon">i</span><p>Project details will be refined with verified test evidence, screenshots and repository documentation as we develop the portfolio.</p></div>
         </section>
 
         <section className="approach-section">
-          <div className="section-kicker">04 / HOW I WORK</div><div className="approach-layout"><h2>Quality is not<br />an afterthought<span className="accent">.</span></h2><div className="approach-steps"><div><span>01</span><section><h3>Understand</h3><p>Review requirements and identify what success should look like.</p></section></div><div><span>02</span><section><h3>Test</h3><p>Explore expected and unexpected user paths with clear test scenarios.</p></section></div><div><span>03</span><section><h3>Report</h3><p>Document reproducible defects and communicate findings clearly.</p></section></div><div><span>04</span><section><h3>Improve</h3><p>Retest fixes and help strengthen the overall user experience.</p></section></div></div></div>
-        </section>
-
-        <section className="contact-section" id="contact"><div className="contact-glow" /><div className="section-kicker">05 / GET IN TOUCH</div><h2>Let’s make better<br />software <span className="gradient-text">together.</span></h2><p>I’m open to QA opportunities, collaboration and conversations with people building useful products.</p><div className="contact-actions"><a className="button button-primary" href="https://www.linkedin.com/in/moses-nyamekeh-824985142" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a><a className="button button-secondary" href="https://github.com/moses95-dot" target="_blank" rel="noreferrer">Explore GitHub ↗</a></div></section>
-
-        <footer className="footer"><a className="brand" href="#home"><span className="brand-mark">M</span><span>moses<span className="brand-dot">.</span>qa</span></a><span>Built with curiosity and a commitment to quality.</span><a href="#home">BACK TO TOP ↑</a></footer>
-      </div>
-    </main>
-  );
-}
