@@ -35,6 +35,37 @@ const projects = [
     repo: 'Ecommerce-e2e-QA',
     accent: 'green',
   },
+  {
+  title: "GhanaTel *555# USSD Telecom & MoMo QA Simulator",
+  role: "QA Automation & Security Engineer",
+  summary:
+    "Interactive mobile telecom & Mobile Money USSD testing sandbox featuring a dual-mode toggle (Buggy v1.0 vs. Fixed v1.1) to expose, document, and automate regression tests for fintech vulnerabilities.",
+  metrics: [
+    "5 Critical/High fintech defects uncovered (Negative currency & double-spend race conditions)",
+    "100% automated regression coverage with Playwright & GitHub Actions CI",
+    "Dual-build sandbox enabling live bug reproduction and patch verification",
+  ],
+  techStack: ["Playwright", "JavaScript (ES6+)", "HTML5/CSS3", "GitHub Actions", "Exploratory Testing"],
+  liveUrl: "https://github.io",
+  githubUrl: "https://github.com/moses95-dot/USSD-Telecom-Simulator",
+  highlights: [
+    {
+      id: "BUG-01",
+      title: "Negative Currency Exploit",
+      detail: "Bypassed amount validation to credit MoMo wallet with negative airtime top-ups; patched with strict > 0 boundary checks.",
+    },
+    {
+      id: "BUG-02",
+      title: "Double-Spend Race Condition",
+      detail: "Triggered concurrent async data purchases on a single balance via rapid clicks; resolved with an atomic transaction lock.",
+    },
+    {
+      id: "BUG-03 & 04",
+      title: "PIN Brute-Force & Session Leakage",
+      detail: "Enforced 3-attempt account lockout and automatic state reset on 25-second USSD inactivity timeouts.",
+    },
+  ],
+}
 ];
 
 const skills = [
